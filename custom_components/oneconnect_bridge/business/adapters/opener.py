@@ -70,6 +70,7 @@ def _warn_unhandled(name: str, value: object) -> None:
 
 class OpenerServiceAdapter:
     service_id = "opener"
+    aliases = ("leftOpener",)
     # 字段名兼容（个别 Profile 用大写 Current）
     _current_fields = ("current", "Current")
     _target_fields = ("target", "Target")
